@@ -16,11 +16,11 @@ Typically, **local variables** and **function parameters** appear in camel case.
 
 Pascal case is a variation of camel case, where the initial letter is capitalized. Use this for **class and function names** in Unity development. Public fields can be pascal case as well. For example:
 
-_**ExamplePlayerController**_
+`ExamplePlayerController`
 
-_**MaxHealthPoints**_
+`MaxHealthPoints`
 
-_**EndOfFile**_
+`EndOfFile`
 
 
 ![Fields and variables table](https://github.com/DaanKikkert/MA-Project/assets/54845837/1a842ab2-3d8d-473d-bfcb-f82e6c4ac639)
