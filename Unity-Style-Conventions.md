@@ -8,7 +8,6 @@ Typically, **local variables** and **function parameters** appear in camel case.
 
 **examplePlayerController**
 **maxHealthPoints**
-
 **endOfFile**
 
 ### Pascal case
@@ -19,3 +18,4 @@ _**ExamplePlayerController**_
 _**MaxHealthPoints**_
 _**EndOfFile**_
 
+![Fields and variables table](https://github.com/DaanKikkert/MA-Project/assets/54845837/1a842ab2-3d8d-473d-bfcb-f82e6c4ac639)
