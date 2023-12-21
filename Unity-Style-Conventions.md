@@ -1,4 +1,6 @@
-# Casing
+# Code Conventions
+
+##  Casing
 
 ### Camel case
 
@@ -25,7 +27,7 @@ Pascal case is a variation of camel case, where the initial letter is capitalize
 
 ![Fields and variables table](https://github.com/DaanKikkert/MA-Project/assets/54845837/1a842ab2-3d8d-473d-bfcb-f82e6c4ac639)
 
-# Variables and Fields
+## Variables and Fields
 Consider these rules for your variables and fields:
 
 **Use nouns for variable names:** Variable names should be clear and descriptive because they represent a specific thing or state. Use a noun when naming them except when the variable is of the type bool (see below).
@@ -44,7 +46,7 @@ Consider these rules for your variables and fields:
 **Specify (or omit) access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works well, but be consistent in how you omit the default access modifier.
 * Remember that you’ll need to use protected if you want this in a subclass later.
 
-# Classes and interfaces
+## Classes and interfaces
 
 Follow these standard rules when naming your classes and interfaces:
 * **Use pascal case nouns for class names:** This will keep your classes organized.
@@ -84,7 +86,7 @@ public interface IDamageable<T>
 }
 ```
 
-# Functions
+## Functions
 In C#, every executed instruction is performed in the context of a function.
 
 Functions perform actions, so apply these rules to name them accordingly:
