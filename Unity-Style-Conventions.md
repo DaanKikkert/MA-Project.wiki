@@ -6,7 +6,9 @@ Also known as camel caps, camel case is the practice of writing phrases without 
 
 Typically, **local variables** and **function parameters** appear in camel case. For example:
 
-
+**examplePlayerController**
+**maxHealthPoints**
+**endOfFile**
 
 ### Pascal case
 
