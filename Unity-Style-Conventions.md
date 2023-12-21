@@ -91,3 +91,16 @@ Functions perform actions, so apply these rules to name them accordingly:
 * **Use camel case for parameters:** Format parameters passed into the functions like local variables.
 * **Functions returning bool should ask questions:** Much like Boolean variables themselves, prefix functions with a verb if they return a true-false condition. This phrases them in the form of a question (e.g., **IsGameOver**, **HasStartedTurn**).
 
+```
+// EXAMPLE: Methods start with a verb.
+public void SetInitialPosition(float x, float y, float z)
+{
+    transform.position = new Vector3(x, y, z);
+}
+
+// EXAMPLE: Methods ask a question when they return bool.
+public bool IsNewPosition(Vector3 currentPosition)
+{
+    return (transform.position == newPosition);
+}
+```
