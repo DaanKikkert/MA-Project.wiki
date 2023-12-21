@@ -46,7 +46,7 @@ Consider these rules for your variables and fields:
 # Classes and interfaces
 
 Follow these standard rules when naming your classes and interfaces:
-* Use pascal case nouns for class names: This will keep your classes organized.
-* If you have a MonoBehaviour in a file, the source file name must match: You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
+* **Use pascal case nouns for class names:** This will keep your classes organized.
+* **If you have a MonoBehaviour in a file, the source file name must match:** You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
 * **Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
 
