@@ -82,3 +82,12 @@ public interface IDamageable<T>
     void Damage(T damageTaken);
 }
 ```
+
+# Functions
+In C#, every executed instruction is performed in the context of a function.
+
+Functions perform actions, so apply these rules to name them accordingly:
+* **Start the name with a verb:** Add context if necessary (e.g., GetDirection, FindTarget, etc.)
+* **Use camel case for parameters:** Format parameters passed into the functions like local variables.
+* **Functions returning bool should ask questions:** Much like Boolean variables themselves, prefix functions with a verb if they return a true-false condition. This phrases them in the form of a question (e.g., **IsGameOver**, **HasStartedTurn**).
+
