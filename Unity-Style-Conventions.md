@@ -43,4 +43,10 @@ Consider these rules for your variables and fields:
 **Specify (or omit) access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works well, but be consistent in how you omit the default access modifier.
 * Remember that you’ll need to use protected if you want this in a subclass later.
 
+# Classes and interfaces
+
+Follow these standard rules when naming your classes and interfaces:
+* Use pascal case nouns for class names: This will keep your classes organized.
+* If you have a MonoBehaviour in a file, the source file name must match: You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
+* *** Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
 
