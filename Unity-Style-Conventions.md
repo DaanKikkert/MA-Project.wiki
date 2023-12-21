@@ -50,6 +50,7 @@ Follow these standard rules when naming your classes and interfaces:
 * **If you have a MonoBehaviour in a file, the source file name must match:** You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
 * **Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
 
+{
 // EXAMPLE: Class formatting
 public class ExampleClass : MonoBehaviour
 {
@@ -79,4 +80,5 @@ public interface IKillable
 public interface IDamageable<T>
 {
     void Damage(T damageTaken);
+}
 }
