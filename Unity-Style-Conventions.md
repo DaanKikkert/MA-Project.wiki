@@ -50,35 +50,4 @@ Follow these standard rules when naming your classes and interfaces:
 * **If you have a MonoBehaviour in a file, the source file name must match:** You might have other internal classes in the file, but only one MonoBehaviour should exist per file.
 * **Prefix interface names with a capital “I”:** Follow this with an adjective that describes the functionality.
 
-{
-// EXAMPLE: Class formatting
-public class ExampleClass : MonoBehaviour
-{
-
-    public int PublicField;
-    public static int MyStaticField;
-
-    private int _packagePrivate;
-    private int _myPrivate;
-
-    private static int _myPrivate;
-
-    protected int _myProtected;
-
-    public void DoSomething()
-    {
-
-    }
-}
-
-// EXAMPLE: Interfaces
-public interface IKillable
-{
-    void Kill();
-}
-
-public interface IDamageable<T>
-{
-    void Damage(T damageTaken);
-}
-}
+[Conventionexample01.txt](https://github.com/DaanKikkert/MA-Project/files/13740465/Conventionexample01.txt)
