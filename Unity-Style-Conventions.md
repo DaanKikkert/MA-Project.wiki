@@ -106,4 +106,3 @@ public bool IsNewPosition(Vector3 currentPosition)
     return (transform.position == newPosition);
 }
 ```
-# Asset Naming Conventions
