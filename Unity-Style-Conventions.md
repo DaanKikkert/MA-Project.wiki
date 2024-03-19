@@ -16,7 +16,7 @@ We write all *variable names* in camel case. For example:
 
 ### Pascal case
 
-Pascal case is a variation of camel case, where the initial letter is capitalized. Use this for **class and function names*.
+Pascal case is a variation of camel case, where the initial letter is capitalized. Use this for *class and function names*.
 
 `ExamplePlayerController`
 
