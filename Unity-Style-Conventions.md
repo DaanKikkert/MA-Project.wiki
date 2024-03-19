@@ -42,7 +42,9 @@ Consider these rules for your variables and fields:
 * Alternatively, use the this keyword to distinguish between member and local variables in context and skip the prefix. Public fields and properties generally don’t have prefixes.
 
 **Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity.
+* Only use public if absolutely necessary.
 * Remember that you’ll need to use protected if you want this in a subclass later.
+
 
 ## Classes and interfaces
 
