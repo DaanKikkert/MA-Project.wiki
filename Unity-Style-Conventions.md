@@ -38,7 +38,7 @@ Consider these rules for your variables and fields:
 **Use meaningful names. Don’t abbreviate (unless it’s math):** Your variable names will reveal their intent. Choose names that are easy to pronounce and search for.
 * While single-letter variables are fine for loops and math expressions, don’t abbreviate in other situations. Clarity is more important than any time saved from omitting a few vowels.
 
-**Avoid too many prefixes or special encoding**
+**Avoid too many prefixes or special encoding**: The variable or function name should be clear enough and the access modifiers will give enough info.
 
 **Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity.
 * Only use public if absolutely necessary.
