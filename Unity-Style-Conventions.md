@@ -6,7 +6,7 @@
 
 Also known as camel caps, camel case is the practice of writing phrases without spaces or punctuation, separating words with a single capitalized letter. The very first letter is in lowercase.
 
-Typically, **local variables** and **function parameters** appear in camel case. For example:
+We write all variable names* in camel case. For example:
 
 `examplePlayerController`
 
