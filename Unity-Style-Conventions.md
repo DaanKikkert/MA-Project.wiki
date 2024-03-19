@@ -61,16 +61,16 @@ public class ExampleClass : MonoBehaviour
     public int PublicField;
     public static int MyStaticField;
 
-    private int _packagePrivate;
-    private int _myPrivate;
+    private int packagePrivate;
+    private int myPrivate;
 
-    private static int _myPrivate;
+    private static int myPrivate;
 
-    protected int _myProtected;
+    protected int myProtected;
 
     public void DoSomething()
     {
-
+.l
     }
 }
 
