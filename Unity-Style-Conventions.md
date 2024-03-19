@@ -38,8 +38,7 @@ Consider these rules for your variables and fields:
 **Use meaningful names. Don’t abbreviate (unless it’s math):** Your variable names will reveal their intent. Choose names that are easy to pronounce and search for.
 * While single-letter variables are fine for loops and math expressions, don’t abbreviate in other situations. Clarity is more important than any time saved from omitting a few vowels.
 
-**Avoid too many prefixes or special encoding**: You can prefix private member variables with an underscore (_) to differentiate them from local variables.
-* Alternatively, use the this keyword to distinguish between member and local variables in context and skip the prefix. Public fields and properties generally don’t have prefixes.
+**Avoid too many prefixes or special encoding**
 
 **Specify access level modifiers consistently**: If you leave off the access modifier, the compiler will assume the access level should be private. This works, but always use an access modifier for clarity.
 * Only use public if absolutely necessary.
